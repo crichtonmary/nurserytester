@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fdf8ef;
+  --foreground: #3d2e28;
+  --cream: #fdf8ef;
+  --cream-dark: #f7ecd9;
+  --coral: #ef7c5c;
+  --coral-dark: #d9602f;
+  --sage: #7fa383;
+  --sage-dark: #5c7f60;
+  --sun: #f3bd4a;
+  --ink: #3d2e28;
+  --ink-soft: #6b5a52;
+  --font-heading-stack: ui-rounded, "SF Pro Rounded", "Segoe UI", "Nunito",
+    system-ui, sans-serif;
+  --font-body-stack: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-dark: var(--cream-dark);
+  --color-coral: var(--coral);
+  --color-coral-dark: var(--coral-dark);
+  --color-sage: var(--sage);
+  --color-sage-dark: var(--sage-dark);
+  --color-sun: var(--sun);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --font-heading: var(--font-heading-stack);
+  --font-body: var(--font-body-stack);
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-body-stack);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading-stack);
+  letter-spacing: -0.01em;
+}
+
+.blob {
+  border-radius: 42% 58% 65% 35% / 45% 40% 60% 55%;
+}
